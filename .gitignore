@@ -6,4 +6,11 @@ __pycache__/
 .ruff_cache/
 data/
 *.db
+.env
+.env.*
+!.env.example
 .workbuddy
+
+# 本地工作文档，不提交
+对话记录.md
+项目进程.md
